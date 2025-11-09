@@ -43,19 +43,20 @@ export default function About() {
 
             <div className="md:col-span-2 relative group w-full max-w-sm mx-auto flex items-center justify-center">
             {profileImage && (
-              <div className="relative w-64 h-64 md:w-72 md:h-72">
-                <div className="absolute inset-0 rounded-full bg-primary/10 animate-pulse"></div>
-                <div className="absolute inset-2 rounded-full bg-card/80 shadow-inner"></div>
-                <Image
-                  src={profileImage.imageUrl}
-                  alt={profileImage.description}
-                  data-ai-hint={profileImage.imageHint}
-                  width={400}
-                  height={400}
-                  className="relative object-cover w-full h-full rounded-full p-2 filter grayscale group-hover:grayscale-0 transition-all duration-300 transform group-hover:scale-105"
-                />
-                 <div className="absolute inset-0 rounded-full border-2 border-primary/50 group-hover:border-primary transition-colors duration-300"></div>
-              </div>
+                <div className="relative w-64 h-64 md:w-72 md:h-72 group">
+                    <div className="absolute inset-0 rounded-full bg-card/80 shadow-2xl transition-all duration-300 group-hover:shadow-glow"></div>
+                    <Image
+                        src={profileImage.imageUrl}
+                        alt={profileImage.description}
+                        data-ai-hint={profileImage.imageHint}
+                        width={400}
+                        height={400}
+                        className="relative object-cover w-full h-full rounded-full transition-all duration-300 transform group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 rounded-full border-2 border-primary/30 group-hover:border-primary/70 transition-colors duration-300"></div>
+                    <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/10 via-transparent to-black/30 pointer-events-none"></div>
+                    <div className="absolute top-[20%] left-[20%] w-1/4 h-1/4 bg-white/10 rounded-full blur-2xl opacity-50 -rotate-45 pointer-events-none transition-all duration-300 group-hover:opacity-80"></div>
+                </div>
             )}
             </div>
         </div>
