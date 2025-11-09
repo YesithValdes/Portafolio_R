@@ -18,9 +18,9 @@ const WhatsappIcon = (props: SVGProps<SVGSVGElement>) => (
   );
 
 const socialLinks = [
-  { icon: Github, href: '#' },
-  { icon: Linkedin, href: '#' },
-  { icon: WhatsappIcon, href: '#' },
+  { icon: Github, href: 'https://github.com/YesithValdes' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/in/alexis-yesith-valdes-valdez-218092211/' },
+  { icon: WhatsappIcon, href: 'https://wa.me/573182532667' },
 ];
 
 export default function Footer() {
