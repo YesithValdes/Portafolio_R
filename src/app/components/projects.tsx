@@ -42,19 +42,8 @@ export default function Projects() {
                  <div className="absolute inset-0 bg-background/50"></div>
               </div>
             </CardHeader>
-            <CardContent className="p-6 flex-grow">
-              <p className="text-sm text-primary font-mono mb-1">Featured Project</p>
-              <CardTitle className="font-headline text-xl text-foreground mb-3">{project.title}</CardTitle>
-              <CardDescription className="text-muted-foreground bg-card/90 p-4 rounded-md shadow-inner">{project.description}</CardDescription>
-            </CardContent>
-            <CardFooter className="p-6 pt-0 justify-between">
-              <div className="flex flex-wrap gap-2">
-                {project.technologies.map(tech => (
-                  <Badge key={tech} variant="secondary" className="font-mono text-xs bg-primary/10 text-primary">
-                    {tech}
-                  </Badge>
-                ))}
-              </div>
+            <CardFooter className="p-6 justify-between">
+               <CardTitle className="font-headline text-xl text-foreground">{project.title}</CardTitle>
               <div className="flex items-center gap-4">
                  <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                     <Github className="h-5 w-5" />
