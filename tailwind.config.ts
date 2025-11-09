@@ -112,11 +112,22 @@ export default {
             borderColor: 'white',
           },
         },
+        'fade-in-up': {
+          '0%': {
+            opacity: '0',
+            transform: 'translateY(10px)',
+          },
+          '100%': {
+            opacity: '1',
+            transform: 'translateY(0)',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        typing: 'typing 2s steps(20) infinite alternate, blink .7s infinite',
+        typing: 'typing 2s steps(20) forwards, blink .7s 3',
+        'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
       },
       dropShadow: {
         glow: [
