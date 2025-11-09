@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X, Code2 } from 'lucide-react';
+import { Menu, X, Code2, Github, Linkedin, Twitter } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
@@ -12,6 +12,12 @@ const navItems = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
+];
+
+const socialLinks = [
+  { icon: Github, href: '#' },
+  { icon: Linkedin, href: '#' },
+  { icon: Twitter, href: '#' },
 ];
 
 export default function Header() {
@@ -93,6 +99,14 @@ export default function Header() {
                 </a>
                 ))}
             </nav>
+          </div>
+
+          <div className="hidden md:flex items-center gap-4">
+            {socialLinks.map((link, index) => (
+                <a key={index} href={link.href} target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-primary transition-colors">
+                    <link.icon className="h-5 w-5" />
+                </a>
+            ))}
           </div>
 
           <div className="md:hidden">
