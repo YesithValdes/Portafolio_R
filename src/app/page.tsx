@@ -5,7 +5,6 @@ import Skills from '@/app/components/skills';
 import Projects from '@/app/components/projects';
 import Contact from '@/app/components/contact';
 import Footer from '@/app/components/footer';
-import { AnimatedSection } from '@/app/components/animated-section';
 
 export default function Home() {
   return (
@@ -38,7 +37,9 @@ export default function Home() {
           </div>
         </div>
       </main>
-      <Footer />
+      <div className="container mx-auto px-4 md:px-8">
+        <Footer />
+      </div>
     </div>
   );
 }

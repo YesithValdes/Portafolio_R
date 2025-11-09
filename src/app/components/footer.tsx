@@ -36,14 +36,6 @@ export default function Footer() {
       <p className="font-mono text-xs">
         Designed & Built by Alexis Valdez
       </p>
-      
-      <div className="hidden md:block fixed bottom-0 right-8" aria-orientation="vertical">
-        <div className="flex flex-col items-center gap-6 after:content-[''] after:block after:w-px after:h-24 after:bg-muted-foreground after:mt-6">
-            <a href="mailto:alexis.valdez@example.com" className="font-mono text-xs tracking-widest [writing-mode:vertical-rl] hover:text-primary transition-colors transform hover:-translate-y-1">
-                alexis.valdez@example.com
-            </a>
-        </div>
-      </div>
     </footer>
   );
 }
