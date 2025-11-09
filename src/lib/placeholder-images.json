@@ -8,27 +8,27 @@
     },
     {
       "id": "project-1",
-      "description": "Screenshot of a modern web application dashboard.",
-      "imageUrl": "https://images.unsplash.com/photo-1508921340878-ba53e1f016ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2ViJTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzYyNjM5OTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "web application"
+      "description": "Abstract visualization of an AI agent's neural network.",
+      "imageUrl": "https://images.unsplash.com/photo-1696253922842-b34a411451a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwYWdlbnR8ZW58MHx8fHwxNzYyNzE3NzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai agent"
     },
     {
       "id": "project-2",
-      "description": "Mobile app interface for a social media platform.",
-      "imageUrl": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzYyNTczMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mobile app"
+      "description": "Sound wave visualization representing a voice AI agent.",
+      "imageUrl": "https://images.unsplash.com/photo-1599481238622-4a739b615c89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2b2ljZSUyMGFzc2lzdGFudHxlbnwwfHx8fDE3NjI3MTc3OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "voice assistant"
     },
     {
       "id": "project-3",
-      "description": "E-commerce website showing a product page.",
-      "imageUrl": "https://images.unsplash.com/photo-1487014679447-9f8336841d58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDB8fHx8MTc2MjU3MzExOHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ecommerce website"
+      "description": "A complex flowchart representing an n8n automation workflow.",
+      "imageUrl": "https://images.unsplash.com/photo-1629904853716-f0bc64219b1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b3JrZmxvdyUyMGF1dG9tYXRpb258ZW58MHx8fHwxNzYyNzE3ODIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "workflow automation"
     },
     {
       "id": "project-4",
-      "description": "Data visualization dashboard with charts and graphs.",
-      "imageUrl": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXRhJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2MjY0Nzk4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "data dashboard"
+      "description": "A sleek and modern website landing page design.",
+      "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYW5kaW5nJTIwcGFnZXxlbnwwfHx8fDE3NjI3MTc4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "landing page"
     }
   ]
 }
