@@ -21,11 +21,10 @@ export default function About() {
         </>
       )}
       <div className='relative'>
-        <div className="flex items-center mb-8">
-            <h2 className="font-headline text-3xl font-bold text-primary whitespace-nowrap">
-            <span className="font-mono text-2xl">01.</span> About Me
-            </h2>
-            <div className="w-full h-[1px] bg-border ml-6"></div>
+        <div className="text-center mb-12">
+          <h2 className="font-headline text-3xl font-bold text-primary">
+            About Me
+          </h2>
         </div>
         
         <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-start">
@@ -45,6 +44,7 @@ export default function About() {
             {profileImage && (
                 <div className="relative w-64 h-64 md:w-72 md:h-72 group">
                     <div className="absolute inset-0 rounded-full bg-card/80 shadow-2xl transition-all duration-300 group-hover:shadow-glow"></div>
+                    <div className="absolute inset-0 rounded-full bg-gradient-radial from-transparent via-transparent to-black/50"></div>
                     <Image
                         src={profileImage.imageUrl}
                         alt={profileImage.description}
@@ -56,6 +56,13 @@ export default function About() {
                     <div className="absolute inset-0 rounded-full border-2 border-primary/30 group-hover:border-primary/70 transition-colors duration-300"></div>
                     <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/10 via-transparent to-black/30 pointer-events-none"></div>
                     <div className="absolute top-[20%] left-[20%] w-1/4 h-1/4 bg-white/10 rounded-full blur-2xl opacity-50 -rotate-45 pointer-events-none transition-all duration-300 group-hover:opacity-80"></div>
+                    <div
+                        className="absolute inset-0 rounded-full"
+                        style={{
+                            background:
+                            'radial-gradient(circle at center, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 50%, rgba(0,0,0,0.5) 95%)',
+                        }}
+                        ></div>
                 </div>
             )}
             </div>

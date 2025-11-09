@@ -21,11 +21,10 @@ const projects = PlaceHolderImages.filter(p => p.id.startsWith('project-')).map(
 export default function Projects() {
   return (
     <section id="projects" className="py-24">
-      <div className="flex items-center mb-12">
-        <h2 className="font-headline text-3xl font-bold text-primary whitespace-nowrap">
-          <span className="font-mono text-2xl">03.</span> Projects
+      <div className="text-center mb-12">
+        <h2 className="font-headline text-3xl font-bold text-primary">
+          Projects
         </h2>
-        <div className="w-full h-[1px] bg-border ml-6"></div>
       </div>
       <div className="grid md:grid-cols-2 gap-6">
         {projects.map((project, index) => (

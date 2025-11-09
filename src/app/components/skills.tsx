@@ -25,11 +25,10 @@ const skills = [
 export default function Skills() {
   return (
     <section id="skills" className="py-24">
-      <div className="flex items-center mb-12">
-        <h2 className="font-headline text-3xl font-bold text-primary whitespace-nowrap">
-          <span className="font-mono text-2xl">02.</span> Skills
+      <div className="text-center mb-12">
+        <h2 className="font-headline text-3xl font-bold text-primary">
+          Skills
         </h2>
-        <div className="w-full h-[1px] bg-border ml-6"></div>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
         {skills.map((skill) => (
