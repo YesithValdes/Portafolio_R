@@ -13,8 +13,8 @@ export default function Contact() {
         <p className="text-gray-300 mb-8">
           I&apos;m currently open to new opportunities and my inbox is always open. Whether you have a question or just want to say hi, I&apos;ll do my best to get back to you!
         </p>
-        <a href="mailto:alexis.valdez@example.com">
-          <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 h-14 px-10 text-base">
+        <a href="https://wa.me/573182532667" target="_blank" rel="noopener noreferrer">
+          <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary h-14 px-10 text-base">
             Say Hello
           </Button>
         </a>
