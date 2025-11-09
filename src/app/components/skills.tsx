@@ -32,10 +32,10 @@ export default function Skills() {
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8">
         {skills.map((skill) => (
           <div key={skill.name} className="flex flex-col items-center gap-4 text-center">
-            <div className="p-4 rounded-full bg-card/50 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
+            <div className="p-4 rounded-full bg-card/80 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
               {skill.icon}
             </div>
-            <p className="font-mono text-sm text-muted-foreground">{skill.name}</p>
+            <p className="font-mono text-sm text-gray-300">{skill.name}</p>
           </div>
         ))}
       </div>

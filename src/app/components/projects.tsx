@@ -29,7 +29,7 @@ export default function Projects() {
       </div>
       <div className="grid md:grid-cols-2 gap-6">
         {projects.map((project, index) => (
-          <Card key={project.id} className="bg-card border-border hover:border-primary/50 transition-all duration-300 group flex flex-col">
+          <Card key={project.id} className="bg-card/80 border-border hover:border-primary/50 transition-all duration-300 group flex flex-col">
             <CardHeader className="p-0">
               <div className="relative aspect-video overflow-hidden rounded-t-lg">
                 <Image
@@ -46,7 +46,7 @@ export default function Projects() {
             <CardContent className="p-6 flex-grow">
               <p className="text-sm text-primary font-mono mb-1">Featured Project</p>
               <CardTitle className="font-headline text-xl text-foreground mb-3">{project.title}</CardTitle>
-              <CardDescription className="text-muted-foreground bg-card p-4 rounded-md shadow-inner">{project.description}</CardDescription>
+              <CardDescription className="text-muted-foreground bg-card/90 p-4 rounded-md shadow-inner">{project.description}</CardDescription>
             </CardContent>
             <CardFooter className="p-6 pt-0 justify-between">
               <div className="flex flex-wrap gap-2">

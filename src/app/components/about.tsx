@@ -15,7 +15,7 @@ export default function About() {
       </div>
       
       <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-start">
-        <div className="md:col-span-3 space-y-4 text-muted-foreground">
+        <div className="md:col-span-3 space-y-4 text-gray-300">
           <p>
             Hello! I&apos;m Jane, a software engineer with a passion for creating dynamic and user-friendly web applications. My journey into web development started with a simple curiosity for how things work on the internet, which has since grown into a fulfilling career.
           </p>

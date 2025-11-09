@@ -7,10 +7,10 @@ export default function Contact() {
         <h2 className="font-mono text-primary mb-4">
           04. What&apos;s Next?
         </h2>
-        <h3 className="font-headline text-4xl md:text-5xl font-bold text-foreground mb-4">
+        <h3 className="font-headline text-4xl md:text-5xl font-bold text-white mb-4">
           Get In Touch
         </h3>
-        <p className="text-muted-foreground mb-8">
+        <p className="text-gray-300 mb-8">
           I&apos;m currently open to new opportunities and my inbox is always open. Whether you have a question or just want to say hi, I&apos;ll do my best to get back to you!
         </p>
         <a href="mailto:example@example.com">

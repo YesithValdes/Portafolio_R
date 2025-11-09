@@ -7,13 +7,13 @@ export default function Hero() {
         <p className="font-mono text-primary mb-4 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
           Hi, my name is
         </p>
-        <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-foreground animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+        <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white animate-fade-in-up" style={{ animationDelay: '200ms' }}>
           Jane Doe.
         </h1>
-        <h2 className="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-muted-foreground mt-2 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+        <h2 className="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-300 mt-2 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
           I build things for the web.
         </h2>
-        <p className="mt-6 max-w-xl text-muted-foreground animate-fade-in-up" style={{ animationDelay: '400ms' }}>
+        <p className="mt-6 max-w-xl text-gray-300 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
           I’m a software engineer specializing in building (and occasionally designing) exceptional digital experiences. Currently, I’m focused on building accessible, human-centered products.
         </p>
         <div className="mt-8 animate-fade-in-up" style={{ animationDelay: '500ms' }}>
