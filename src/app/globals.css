@@ -207,4 +207,15 @@
       from { transform: rotateX(70deg) rotateZ(0deg); }
       to { transform: rotateX(70deg) rotateZ(360deg); } /* Rotates 360 degrees on Z-axis */
   }
+
+  @keyframes colorChange {
+    0% { color: hsl(var(--primary)); }
+    33% { color: hsl(var(--chart-4)); }
+    66% { color: hsl(var(--accent)); }
+    100% { color: hsl(var(--primary)); }
+  }
+
+  .animate-color-change {
+    animation: colorChange 8s linear infinite;
+  }
 }

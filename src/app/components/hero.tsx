@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 
 export default function Hero() {
   return (
@@ -7,7 +8,7 @@ export default function Hero() {
         <p className="font-mono text-primary mb-4 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
           Hi, my name is
         </p>
-        <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+        <h1 className={cn("font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold animate-fade-in-up animate-color-change")} style={{ animationDelay: '200ms' }}>
           Alexis Valdez.
         </h1>
         <div className="animate-fade-in-up flex justify-center md:justify-start" style={{ animationDelay: '300ms' }}>
