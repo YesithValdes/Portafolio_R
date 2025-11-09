@@ -11,26 +11,26 @@ export default function Home() {
     <div className="bg-background text-foreground">
       <Header />
       <main>
-        <div className="relative">
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
+        <div className="md:relative">
+          <div className="md:sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
             <Hero />
           </div>
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
+          <div className="md:sticky top-0 md:h-screen flex flex-col items-center justify-center bg-background py-16 md:py-0">
             <div className="container mx-auto px-4 md:px-8">
                 <About />
             </div>
           </div>
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
+          <div className="md:sticky top-0 md:h-screen flex flex-col items-center justify-center bg-background py-16 md:py-0">
              <div className="container mx-auto px-4 md:px-8">
                 <Skills />
             </div>
           </div>
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
+          <div className="md:sticky top-0 md:h-screen flex flex-col items-center justify-center bg-background py-16 md:py-0">
              <div className="container mx-auto px-4 md:px-8">
                 <Projects />
             </div>
           </div>
-           <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
+           <div className="md:sticky top-0 h-screen flex flex-col items-center justify-center bg-background py-16 md:py-0">
              <div className="container mx-auto px-4 md:px-8">
                 <Contact />
             </div>

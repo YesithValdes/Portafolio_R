@@ -42,30 +42,31 @@ export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState('');
 
-  const handleScrollTo = (sectionIndex: number) => {
-    window.scrollTo({
-      top: window.innerHeight * sectionIndex,
-      behavior: 'smooth',
-    });
+  const handleScrollTo = (sectionId: string) => {
+    const section = document.getElementById(sectionId.substring(1));
+    if (section) {
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
   };
 
-  const handleNavClick = (e: MouseEvent<HTMLAnchorElement>, sectionIndex: number) => {
+  const handleNavClick = (e: MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
-    handleScrollTo(sectionIndex);
+    handleScrollTo(href);
     setIsMobileMenuOpen(false);
   };
   
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
-      const currentSection = Math.round(window.scrollY / window.innerHeight);
       
-      const activeItem = navItems.find(item => item.sectionIndex === currentSection);
-      if (activeItem) {
-        setActiveLink(activeItem.href);
-      } else if (currentSection === 0) {
-        setActiveLink('');
-      }
+      let currentSection = '';
+      navItems.forEach(item => {
+        const section = document.getElementById(item.href.substring(1));
+        if (section && window.scrollY >= section.offsetTop - window.innerHeight / 2) {
+          currentSection = item.href;
+        }
+      });
+      setActiveLink(currentSection);
     };
 
     window.addEventListener('scroll', handleScroll);
@@ -85,7 +86,7 @@ export default function Header() {
     >
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" onClick={(e) => { e.preventDefault(); handleScrollTo(0); }} className="flex items-center gap-2 font-headline text-lg font-bold text-primary">
+          <Link href="/" onClick={(e) => { e.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'}) }} className="flex items-center gap-2 font-headline text-lg font-bold text-primary">
             <Code2 className="h-6 w-6" />
             AIFolio
           </Link>
@@ -96,7 +97,7 @@ export default function Header() {
                 <a
                     key={item.label}
                     href={item.href}
-                    onClick={(e) => handleNavClick(e, item.sectionIndex)}
+                    onClick={(e) => handleNavClick(e, item.href)}
                     className={cn(
                         "font-mono text-sm transition-colors",
                         activeLink === item.href ? "text-primary" : "text-foreground hover:text-primary"
@@ -128,7 +129,7 @@ export default function Header() {
               <SheetContent side="right" className="bg-background w-3/4">
                 <div className="flex flex-col h-full p-6">
                   <div className="flex justify-between items-center mb-12">
-                     <Link href="/" onClick={(e) => { e.preventDefault(); handleScrollTo(0); setIsMobileMenuOpen(false); }} className="flex items-center gap-2 font-headline text-lg font-bold text-primary">
+                     <Link href="/" onClick={(e) => { e.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'}); setIsMobileMenuOpen(false); }} className="flex items-center gap-2 font-headline text-lg font-bold text-primary">
                         <Code2 className="h-6 w-6" />
                         AIFolio
                       </Link>
@@ -143,7 +144,7 @@ export default function Header() {
                       <a
                         key={item.label}
                         href={item.href}
-                        onClick={(e) => handleNavClick(e, item.sectionIndex)}
+                        onClick={(e) => handleNavClick(e, item.href)}
                         className={cn(
                             "font-mono text-lg transition-colors text-center",
                              activeLink === item.href ? "text-primary" : "text-foreground hover:text-primary"
