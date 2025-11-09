@@ -42,8 +42,7 @@ export default function Projects() {
                  <div className="absolute inset-0 bg-background/50"></div>
               </div>
             </CardHeader>
-            <CardFooter className="p-6 justify-between">
-               <CardTitle className="font-headline text-xl text-foreground">{project.title}</CardTitle>
+            <CardFooter className="p-6 justify-end">
               <div className="flex items-center gap-4">
                  <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                     <Github className="h-5 w-5" />
