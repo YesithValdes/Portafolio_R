@@ -101,11 +101,13 @@ export default function Header() {
             </nav>
           </div>
 
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden md:flex items-center gap-2">
             {socialLinks.map((link, index) => (
-                <a key={index} href={link.href} target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-primary transition-colors">
-                    <link.icon className="h-5 w-5" />
-                </a>
+                <Button key={index} variant="ghost" size="icon" asChild>
+                    <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-primary transition-colors">
+                        <link.icon className="h-5 w-5" />
+                    </a>
+                </Button>
             ))}
           </div>
 
