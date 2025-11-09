@@ -42,16 +42,25 @@ export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState('');
 
-  const handleScrollTo = (sectionId: string) => {
-    const section = document.getElementById(sectionId.substring(1));
-    if (section) {
-      section.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
-  const handleNavClick = (e: MouseEvent<HTMLAnchorElement>, href: string) => {
+  const handleScrollTo = (e: MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
-    handleScrollTo(href);
+    const sectionId = href.substring(1);
+    const section = document.getElementById(sectionId);
+    
+    if (section) {
+        const parentContainer = section.closest('.md\\:relative');
+        if (parentContainer) {
+            const sectionIndex = Array.from(parentContainer.children).findIndex(child => child.contains(section));
+            if (sectionIndex !== -1) {
+                window.scrollTo({
+                    top: window.innerHeight * sectionIndex,
+                    behavior: 'smooth'
+                });
+            }
+        } else {
+            section.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
     setIsMobileMenuOpen(false);
   };
   
@@ -59,14 +68,15 @@ export default function Header() {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
       
-      let currentSection = '';
-      navItems.forEach(item => {
-        const section = document.getElementById(item.href.substring(1));
-        if (section && window.scrollY >= section.offsetTop - window.innerHeight / 2) {
-          currentSection = item.href;
-        }
-      });
-      setActiveLink(currentSection);
+      const scrollPosition = window.scrollY + window.innerHeight / 2;
+      const sectionIndex = Math.floor(scrollPosition / window.innerHeight);
+      const activeItem = navItems.find(item => item.sectionIndex === sectionIndex);
+
+      if (activeItem) {
+          setActiveLink(activeItem.href);
+      } else if (sectionIndex === 0) {
+          setActiveLink('');
+      }
     };
 
     window.addEventListener('scroll', handleScroll);
@@ -97,7 +107,7 @@ export default function Header() {
                 <a
                     key={item.label}
                     href={item.href}
-                    onClick={(e) => handleNavClick(e, item.href)}
+                    onClick={(e) => handleScrollTo(e, item.href)}
                     className={cn(
                         "font-mono text-sm transition-colors",
                         activeLink === item.href ? "text-primary" : "text-foreground hover:text-primary"
@@ -144,7 +154,7 @@ export default function Header() {
                       <a
                         key={item.label}
                         href={item.href}
-                        onClick={(e) => handleNavClick(e, item.href)}
+                        onClick={(e) => handleScrollTo(e, item.href)}
                         className={cn(
                             "font-mono text-lg transition-colors text-center",
                              activeLink === item.href ? "text-primary" : "text-foreground hover:text-primary"
