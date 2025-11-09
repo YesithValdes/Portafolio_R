@@ -8,13 +8,14 @@ export default function About() {
 
   return (
     <section id="about" className="relative py-24 rounded-lg overflow-hidden">
+      <div className="absolute inset-0 bg-background"></div>
       {backgroundImage && (
         <>
             <Image
                 src={backgroundImage.imageUrl}
                 alt="Abstract background"
                 fill
-                className="object-cover"
+                className="object-cover opacity-10"
                 data-ai-hint="abstract background"
             />
             <div className="absolute inset-0 bg-background/90"></div>
