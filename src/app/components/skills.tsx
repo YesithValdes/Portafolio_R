@@ -5,8 +5,6 @@ import {
   Carousel,
   CarouselContent,
   CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
 } from "@/components/ui/carousel"
 import {
   N8nIcon,
@@ -34,7 +32,7 @@ const skills = [
 
 export default function Skills() {
     const plugin = useRef(
-        Autoplay({ delay: 2000, stopOnInteraction: true })
+        Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false })
     )
   return (
     <section id="skills" className="py-32">
@@ -50,8 +48,6 @@ export default function Skills() {
           loop: true,
         }}
         className="w-full max-w-4xl mx-auto"
-        onMouseEnter={plugin.current.stop}
-        onMouseLeave={plugin.current.reset}
       >
         <CarouselContent>
           {skills.map((skill, index) => (
@@ -65,8 +61,6 @@ export default function Skills() {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious />
-        <CarouselNext />
       </Carousel>
     </section>
   );
