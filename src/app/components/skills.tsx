@@ -31,7 +31,7 @@ export default function Skills() {
     <section id="skills" className="py-32">
       <div className="text-center mb-12">
         <h2 className="font-headline text-3xl font-bold text-primary">
-          Skills
+          Technical Skills
         </h2>
       </div>
       <div 
