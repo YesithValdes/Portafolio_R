@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { cn } from '@/lib/utils';
+import { N8nIcon, PromptingIcon } from './tech-icons';
 
 export default function About() {
   const profileImage = PlaceHolderImages.find(p => p.id === 'about-me');
@@ -28,7 +29,7 @@ export default function About() {
           </h2>
         </div>
         
-        <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-start">
+        <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-center">
             <div className="md:col-span-3 space-y-4 text-gray-300">
             <p>
                 Hello! I&apos;m Alexis, an AI solutions developer with a passion for creating intelligent and automated systems. My journey into AI began with a deep curiosity for how machines can learn and solve complex problems, which has evolved into a career of building practical and impactful AI-driven applications.
@@ -41,29 +42,23 @@ export default function About() {
             </p>
             </div>
 
-            <div className="md:col-span-2 relative group w-full max-w-sm mx-auto flex items-center justify-center">
+            <div className="md:col-span-2 relative w-full max-w-sm mx-auto flex items-center justify-center">
             {profileImage && (
-                <div className="relative w-64 h-64 md:w-72 md:h-72 group">
-                    <div className="absolute inset-0 rounded-full bg-card/80 shadow-2xl transition-all duration-300 group-hover:shadow-glow"></div>
-                    <div className="absolute inset-0 rounded-full bg-gradient-radial from-transparent via-transparent to-black/50"></div>
-                    <Image
-                        src={profileImage.imageUrl}
-                        alt={profileImage.description}
-                        data-ai-hint={profileImage.imageHint}
-                        width={400}
-                        height={400}
-                        className="relative object-cover w-full h-full rounded-full transition-all duration-300 transform group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 rounded-full border-2 border-primary/30 group-hover:border-primary/70 transition-colors duration-300"></div>
-                    <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/10 via-transparent to-black/30 pointer-events-none"></div>
-                    <div className="absolute top-[20%] left-[20%] w-1/4 h-1/4 bg-white/10 rounded-full blur-2xl opacity-50 -rotate-45 pointer-events-none transition-all duration-300 group-hover:opacity-80"></div>
-                    <div
-                        className="absolute inset-0 rounded-full"
-                        style={{
-                            background:
-                            'radial-gradient(circle at center, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 50%, rgba(0,0,0,0.5) 95%)',
-                        }}
-                        ></div>
+                <div className="solar-system-container">
+                    <div 
+                        className="sun"
+                        style={{ backgroundImage: `url('${profileImage.imageUrl}')` }}
+                    ></div>
+                    <div className="orbit orbit-1">
+                        <div className="planet planet-mercury flex items-center justify-center">
+                            <N8nIcon className='h-4 w-4' />
+                        </div>
+                    </div>
+                    <div className="orbit orbit-2">
+                        <div className="planet planet-venus flex items-center justify-center">
+                            <PromptingIcon className='h-5 w-5' />
+                        </div>
+                    </div>
                 </div>
             )}
             </div>

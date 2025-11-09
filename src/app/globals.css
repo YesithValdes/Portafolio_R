@@ -96,4 +96,115 @@
   .carousel-container:hover .carousel-slide {
     animation-play-state: paused;
   }
+
+  /* --- GENERAL STYLES AND 3D CONFIGURATION --- */
+  .solar-system-container {
+      /* Defines the depth and viewpoint for the 3D scene */
+      perspective: 800px; 
+      position: relative;
+      width: 400px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d; /* Allows child elements to move in 3D */
+  }
+
+  /* --- CENTRAL "SUN" (NOW WITH A PERSON'S PHOTO) --- */
+  .sun {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      overflow: hidden; /* Crucial to crop the image into a circle */
+      
+      /* --- IMAGE OF THE PERSON --- */
+      background-size: cover; /* Ensures the image covers the entire circle */
+      background-position: center; /* Centers the image */
+      background-repeat: no-repeat;
+      
+      /* Sombra para crear un efecto de resplandor suave alrededor de la persona */
+      box-shadow: 0 0 30px rgba(100, 255, 218, 0.5), 0 0 60px rgba(100, 255, 218, 0.3); /* Gentle primary color glow */
+      z-index: 10;
+      /* Animation for a subtle glow effect, adjusted for a photo */
+      animation: personSunGlow 10s ease-in-out infinite alternate; 
+  }
+
+  /* --- ORBITS (ELLIPSES) --- */
+  .orbit {
+      position: absolute;
+      /* Dotted/dashed style for the ellipses */
+      border: 1px dashed hsla(var(--foreground) / 0.3);
+      border-radius: 50%;
+      transform-style: preserve-3d;
+      
+      /* KEY TRICK: We tilt the circle to make it look like a 3D ellipse */
+      transform: rotateX(70deg); 
+      
+      /* Revolution animation is applied here */
+  }
+
+  /* Definition of the first orbit (Mercury) */
+  .orbit-1 {
+      width: 250px;
+      height: 250px;
+      animation: revolution1 15s linear infinite; /* Faster */
+  }
+
+  /* Definition of the second orbit (Venus) */
+  .orbit-2 {
+      width: 350px;
+      height: 350px;
+      animation: revolution2 30s linear infinite; /* Slower */
+  }
+
+  /* --- PLANETS --- */
+  .planet {
+      position: absolute;
+      border-radius: 50%;
+      
+      /* Undoes the orbit's tilt (rotateX(70deg)) so the planet appears upright */
+      transform: rotateX(-70deg); 
+      top: 50%; /* Vertical alignment */
+      background-color: hsl(var(--card));
+      border: 1px solid hsl(var(--primary) / 0.5);
+  }
+  
+  /* Planet 1: Mercury */
+  .planet-mercury {
+      width: 30px;
+      height: 30px;
+      margin-top: -15px;
+      right: -15px; /* Initial position on the right edge */
+      box-shadow: 0 0 10px rgba(100, 255, 218, 0.5);
+  }
+
+  /* Planet 2: Venus */
+  .planet-venus {
+      width: 40px;
+      height: 40px;
+      margin-top: -20px;
+      right: -20px; 
+      box-shadow: 0 0 15px hsla(var(--accent) / 0.8);
+  }
+
+  /* --- KEYFRAMES --- */
+  
+  /* Animation for a subtle glow around the person's photo */
+  @keyframes personSunGlow {
+      from { box-shadow: 0 0 30px hsla(var(--primary) / 0.5), 0 0 60px hsla(var(--primary) / 0.3); }
+      to { box-shadow: 0 0 35px hsla(var(--primary) / 0.6), 0 0 70px hsla(var(--primary) / 0.4); }
+  }
+
+  /* Revolution Animation 1 (Mercury) */
+  @keyframes revolution1 {
+      from { transform: rotateX(70deg) rotateZ(0deg); }
+      to { transform: rotateX(70deg) rotateZ(360deg); } /* Rotates 360 degrees on Z-axis */
+  }
+
+  /* Revolution Animation 2 (Venus) */
+  @keyframes revolution2 {
+      from { transform: rotateX(70deg) rotateZ(0deg); }
+      to { transform: rotateX(70deg) rotateZ(360deg); } /* Rotates 360 degrees on Z-axis */
+  }
 }
