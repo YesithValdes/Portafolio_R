@@ -82,3 +82,18 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); } 
+  }
+
+  .carousel-slide {
+    animation: scroll 40s linear infinite;
+  }
+
+  .carousel-container:hover .carousel-slide {
+    animation-play-state: paused;
+  }
+}

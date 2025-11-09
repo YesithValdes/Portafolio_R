@@ -1,11 +1,5 @@
 'use client';
-import { useRef } from 'react';
-import Autoplay from "embla-carousel-autoplay"
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel"
+
 import {
   N8nIcon,
   PromptingIcon,
@@ -17,7 +11,6 @@ import {
   PerplexityIcon,
   GithubIcon,
 } from './tech-icons';
-import { cn } from '@/lib/utils';
 
 const skills = [
   { name: 'n8n', icon: <N8nIcon className="h-10 w-10" /> },
@@ -31,12 +24,9 @@ const skills = [
   { name: 'GitHub', icon: <GithubIcon className="h-10 w-10" /> },
 ];
 
-const duplicatedSkills = [...skills, ...skills, ...skills, ...skills];
+const duplicatedSkills = [...skills, ...skills];
 
 export default function Skills() {
-    const plugin = useRef(
-        Autoplay({ delay: 1000, stopOnInteraction: false, stopOnMouseEnter: true, stopOnFocusIn: false })
-    )
   return (
     <section id="skills" className="py-32">
       <div className="text-center mb-12">
@@ -44,27 +34,23 @@ export default function Skills() {
           Skills
         </h2>
       </div>
-      <Carousel
-        plugins={[plugin.current]}
-        opts={{
-          align: "start",
-          loop: true,
-        }}
-        className="w-full max-w-4xl mx-auto"
+      <div 
+        className="w-full max-w-4xl mx-auto overflow-hidden carousel-container"
+        style={{ maskImage: 'linear-gradient(to right, rgba(0,0,0,0), black 20%, black 80%, rgba(0,0,0,0))' }}
       >
-        <CarouselContent className="-ml-1 [mask-image:linear-gradient(to_right,rgba(0,0,0,0)_0%,rgb(0,0,0)_10%,rgb(0,0,0)_90%,rgba(0,0,0,0)_100%)]">
+        <div className="flex w-max carousel-slide">
           {duplicatedSkills.map((skill, index) => (
-            <CarouselItem key={index} className="basis-auto pl-10">
-                <div className="flex flex-col items-center gap-4 text-center">
-                    <div className="p-4 rounded-full bg-card/80 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
-                    {skill.icon}
-                    </div>
-                    <p className="font-mono text-sm text-gray-300">{skill.name}</p>
+            <div key={index} className="flex-shrink-0 px-10">
+              <div className="flex flex-col items-center gap-4 text-center">
+                <div className="p-4 rounded-full bg-card/80 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
+                  {skill.icon}
                 </div>
-            </CarouselItem>
+                <p className="font-mono text-sm text-gray-300">{skill.name}</p>
+              </div>
+            </div>
           ))}
-        </CarouselContent>
-      </Carousel>
+        </div>
+      </div>
     </section>
   );
 }
