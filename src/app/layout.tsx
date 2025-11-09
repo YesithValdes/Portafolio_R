@@ -4,8 +4,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'DevFolio',
-  description: "A developer's portfolio to showcase skills, experience, and projects.",
+  title: 'AIFolio',
+  description: "An AI developer's portfolio to showcase skills, experience, and projects.",
 };
 
 export default function RootLayout({

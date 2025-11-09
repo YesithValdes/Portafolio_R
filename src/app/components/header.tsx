@@ -37,7 +37,7 @@ export default function Header() {
         <div className="flex h-16 items-center justify-between">
           <Link href="/" className="flex items-center gap-2 font-headline text-lg font-bold text-primary">
             <Code2 className="h-6 w-6" />
-            DevFolio
+            AIFolio
           </Link>
 
           <nav className="hidden md:flex items-center gap-6">
@@ -69,7 +69,7 @@ export default function Header() {
                   <div className="flex justify-between items-center mb-12">
                      <Link href="/" className="flex items-center gap-2 font-headline text-lg font-bold text-primary" onClick={() => setIsMobileMenuOpen(false)}>
                         <Code2 className="h-6 w-6" />
-                        DevFolio
+                        AIFolio
                       </Link>
                     <SheetTrigger asChild>
                       <Button variant="ghost" size="icon">
