@@ -20,7 +20,7 @@ export default function Hero() {
         </p>
         <div className="mt-8 animate-fade-in-up" style={{ animationDelay: '500ms' }}>
           <a href="#projects">
-            <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10">
+            <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary">
               Check out my projects
             </Button>
           </a>
