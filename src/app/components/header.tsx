@@ -39,23 +39,20 @@ export default function Header() {
             <Code2 className="h-6 w-6" />
             AIFolio
           </Link>
-
-          <nav className="hidden md:flex items-center gap-6">
-            {navItems.map((item, index) => (
-              <a
-                key={item.label}
-                href={item.href}
-                className="font-mono text-sm text-foreground hover:text-primary transition-colors"
-              >
-                <span className="text-primary">0{index + 1}.</span> {item.label}
-              </a>
-            ))}
-             <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-              <Button variant="outline" size="sm" className="border-primary text-primary hover:bg-primary/10 hover:text-primary">
-                Resume
-              </Button>
-            </a>
-          </nav>
+          
+          <div className="flex-1 flex justify-center">
+            <nav className="hidden md:flex items-center gap-6">
+                {navItems.map((item) => (
+                <a
+                    key={item.label}
+                    href={item.href}
+                    className="font-mono text-sm text-foreground hover:text-primary transition-colors"
+                >
+                    {item.label}
+                </a>
+                ))}
+            </nav>
+          </div>
 
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -85,15 +82,9 @@ export default function Header() {
                         onClick={() => setIsMobileMenuOpen(false)}
                         className="font-mono text-lg text-foreground hover:text-primary transition-colors text-center"
                       >
-                        <p className="text-primary">0{index + 1}.</p>
                         {item.label}
                       </a>
                     ))}
-                    <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="mt-4">
-                      <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary/10 w-48">
-                        Resume
-                      </Button>
-                    </a>
                   </nav>
                 </div>
               </SheetContent>
