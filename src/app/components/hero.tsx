@@ -10,9 +10,11 @@ export default function Hero() {
         <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white animate-fade-in-up" style={{ animationDelay: '200ms' }}>
           Alexis Valdez.
         </h1>
-        <h2 className="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-300 mt-2 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
-          I solve problems with AI.
-        </h2>
+        <div className="animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+            <h2 className="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-300 mt-2 w-fit overflow-hidden whitespace-nowrap border-r-4 border-r-white pr-2 animate-typing">
+            I solve problems with AI.
+            </h2>
+        </div>
         <p className="mt-6 max-w-xl text-gray-300 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
           I’m a software engineer specializing in building exceptional AI-powered digital experiences. Currently, I’m focused on leveraging automation, RAG, and advanced prompting to build human-centered products.
         </p>
