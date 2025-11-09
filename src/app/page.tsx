@@ -9,27 +9,33 @@ import { AnimatedSection } from '@/app/components/animated-section';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen bg-background text-foreground">
+    <div className="bg-background text-foreground">
       <Header />
-      <main className="flex-grow">
-        <Hero />
-
-        <div className="container mx-auto px-4 md:px-8">
-          <AnimatedSection>
-            <About />
-          </AnimatedSection>
-          
-          <AnimatedSection>
-            <Skills />
-          </AnimatedSection>
-
-          <AnimatedSection>
-            <Projects />
-          </AnimatedSection>
-
-          <AnimatedSection>
-            <Contact />
-          </AnimatedSection>
+      <main>
+        <div className="relative">
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+            <Hero />
+          </div>
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+            <div className="container mx-auto px-4 md:px-8">
+                <About />
+            </div>
+          </div>
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+             <div className="container mx-auto px-4 md:px-8">
+                <Skills />
+            </div>
+          </div>
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+             <div className="container mx-auto px-4 md:px-8">
+                <Projects />
+            </div>
+          </div>
+           <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+             <div className="container mx-auto px-4 md:px-8">
+                <Contact />
+            </div>
+          </div>
         </div>
       </main>
       <Footer />
