@@ -17,13 +17,51 @@ const navItems = [
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeLink, setActiveLink] = useState('');
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
+
+    const sections = navItems.map((item) => {
+      const href = item.href;
+      // Ensure that the selector is valid, handling cases where href might be just "/"
+      if (href.startsWith('#')) {
+        return document.getElementById(href.substring(1));
+      }
+      return null;
+    }).filter(Boolean) as HTMLElement[];
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveLink(`#${entry.target.id}`);
+          }
+        });
+      },
+      {
+        rootMargin: '-50% 0px -50% 0px',
+        threshold: 0,
+      }
+    );
+
+    sections.forEach((section) => {
+      if (section) {
+        observer.observe(section);
+      }
+    });
+
     window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      sections.forEach((section) => {
+        if (section) {
+          observer.unobserve(section);
+        }
+      });
+    };
   }, []);
 
   return (
@@ -46,7 +84,10 @@ export default function Header() {
                 <a
                     key={item.label}
                     href={item.href}
-                    className="font-mono text-sm text-foreground hover:text-primary transition-colors"
+                    className={cn(
+                        "font-mono text-sm transition-colors",
+                        activeLink === item.href ? "text-primary" : "text-foreground hover:text-primary"
+                    )}
                 >
                     {item.label}
                 </a>
@@ -80,7 +121,10 @@ export default function Header() {
                         key={item.label}
                         href={item.href}
                         onClick={() => setIsMobileMenuOpen(false)}
-                        className="font-mono text-lg text-foreground hover:text-primary transition-colors text-center"
+                        className={cn(
+                            "font-mono text-lg transition-colors text-center",
+                             activeLink === item.href ? "text-primary" : "text-foreground hover:text-primary"
+                        )}
                       >
                         {item.label}
                       </a>
