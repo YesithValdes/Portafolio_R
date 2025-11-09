@@ -1,5 +1,7 @@
 
 'use client';
+import { useRef } from 'react';
+import Autoplay from "embla-carousel-autoplay"
 import {
   Carousel,
   CarouselContent,
@@ -32,6 +34,9 @@ const skills = [
 ];
 
 export default function Skills() {
+    const plugin = useRef(
+        Autoplay({ delay: 2000, stopOnInteraction: true })
+    )
   return (
     <section id="skills" className="py-32">
       <div className="text-center mb-12">
@@ -40,11 +45,14 @@ export default function Skills() {
         </h2>
       </div>
       <Carousel
+        plugins={[plugin.current]}
         opts={{
           align: "start",
           loop: true,
         }}
         className="w-full max-w-4xl mx-auto"
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
       >
         <CarouselContent>
           {skills.map((skill, index) => (
