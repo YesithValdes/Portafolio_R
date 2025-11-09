@@ -8,13 +8,13 @@ export default function Hero() {
           Hi, my name is
         </p>
         <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white animate-fade-in-up" style={{ animationDelay: '200ms' }}>
-          Jane Doe.
+          Alexis Valdez.
         </h1>
         <h2 className="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-300 mt-2 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
-          I build things for the web.
+          I solve problems with AI.
         </h2>
         <p className="mt-6 max-w-xl text-gray-300 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
-          I’m a software engineer specializing in building (and occasionally designing) exceptional digital experiences. Currently, I’m focused on building accessible, human-centered products.
+          I’m a software engineer specializing in building exceptional AI-powered digital experiences. Currently, I’m focused on leveraging automation, RAG, and advanced prompting to build human-centered products.
         </p>
         <div className="mt-8 animate-fade-in-up" style={{ animationDelay: '500ms' }}>
           <a href="#projects">

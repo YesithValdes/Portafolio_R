@@ -31,13 +31,13 @@ export default function About() {
         <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-start">
             <div className="md:col-span-3 space-y-4 text-gray-300">
             <p>
-                Hello! I&apos;m Jane, a software engineer with a passion for creating dynamic and user-friendly web applications. My journey into web development started with a simple curiosity for how things work on the internet, which has since grown into a fulfilling career.
+                Hello! I&apos;m Alexis, an AI solutions developer with a passion for creating intelligent and automated systems. My journey into AI began with a deep curiosity for how machines can learn and solve complex problems, which has evolved into a career of building practical and impactful AI-driven applications.
             </p>
             <p>
-                I enjoy the process of turning complex problems into beautiful, interactive designs. I&apos;m constantly learning new technologies and improving my skills to keep up with the ever-evolving world of web development.
+                I specialize in using tools like Retrieval-Augmented Generation (RAG) and advanced prompting techniques to create powerful solutions. I enjoy designing everything from automated workflows to dynamic websites and landing pages, always with a focus on this ever-evolving AI environment.
             </p>
             <p>
-                When I&apos;m not coding, you can find me exploring new hiking trails, trying out new coffee shops, or getting lost in a good book.
+                When I&apos;m not architecting AI models, you can find me exploring the latest research papers, experimenting with new platforms, or contributing to open-source projects.
             </p>
             </div>
 

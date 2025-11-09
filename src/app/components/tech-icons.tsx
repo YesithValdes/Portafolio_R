@@ -1,4 +1,4 @@
-import type { SVGProps } from 'react';
+import { Github, type SVGProps } from 'lucide-react';
 
 export const ReactIcon = (props: SVGProps<SVGSVGElement>) => (
   <svg viewBox="-10.5 -9.45 21 18.9" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
@@ -31,7 +31,6 @@ export const TypescriptIcon = (props: SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-
 export const JavascriptIcon = (props: SVGProps<SVGSVGElement>) => (
     <svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
       <path d="M0 0H128V128H0V0Z" fill="#F7DF1E"/>
@@ -63,5 +62,70 @@ export const GitIcon = (props: SVGProps<SVGSVGElement>) => (
         <circle fill="#F05033" cx="25.75" cy="58.21" r="5.79"/>
         <circle fill="#F05033" cx="25.75" cy="22.25" r="5.79"/>
         <circle fill="#F05033" cx="46.54" cy="51.52" r="5.79"/>
+    </svg>
+);
+
+export const GithubIcon = (props: SVGProps<SVGSVGElement>) => (
+    <Github {...props} />
+);
+
+export const N8nIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" {...props}>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.04 15.65v-4.52H8.57V8.8h2.39V7.35l4.58.01v1.44h-2.2v4.33h2.17v4.32h-4.57z" />
+    </svg>
+);
+
+export const PromptingIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <polyline points="4 7 4 4 7 4" />
+        <line x1="9" y1="15" x2="15" y2="15" />
+        <line x1="9" y1="9" x2="15" y2="9" />
+        <path d="M20 17l-4-4 4-4" />
+        <path d="M4 17l4-4-4-4" />
+    </svg>
+);
+
+export const AiPlatformsIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18" />
+        <line x1="7" y1="7" x2="7.01" y2="7" />
+        <line x1="12" y1="7" x2="12.01" y2="7" />
+        <line x1="17" y1="7" x2="17.01" y2="7" />
+        <line x1="7" y1="12" x2="7.01" y2="12" />
+        <line x1="12" y1="12" x2="12.01" y2="12" />
+        <line x1="17" y1="12" x2="17.01" y2="12" />
+        <line x1="7" y1="17" x2="7.01" y2="17" />
+        <line x1="12" y1="17" x2="12.01" y2="17" />
+        <line x1="17" y1="17" x2="17.01" y2="17" />
+    </svg>
+);
+
+export const GeminiIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" {...props}>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.93 14.83l-3.9-3.9a.996.996 0 0 1 0-1.41l3.9-3.9a.996.996 0 1 1 1.41 1.41L9 11.59l2.48 2.48a.996.996 0 1 1-1.41 1.41zm5.86-7.07l-3.9 3.9a.996.996 0 0 0 0 1.41l3.9 3.9a.996.996 0 1 0 1.41-1.41L15 13.41l2.48-2.48a.996.996 0 0 0-1.41-1.41z" />
+    </svg>
+);
+
+export const ChatGptIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" {...props}>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.23 13.79c-.39.39-1.02.39-1.41 0L12 12.41l-2.82 2.82c-.39.39-1.02.39-1.41 0-.39-.39-.39-1.02 0-1.41L10.59 11 7.77 8.18c-.39-.39-.39-1.02 0-1.41.39-.39 1.02-.39 1.41 0L12 9.59l2.82-2.82c.39-.39 1.02-.39 1.41 0 .39.39.39 1.02 0 1.41L13.41 11l2.82 2.82c.39.39.39 1.03 0 1.42z" />
+    </svg>
+);
+
+export const ClaudeIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" {...props}>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2-9h4v2h-4v-2zm0 4h4v2h-4v-2z" />
+    </svg>
+);
+
+export const GrokIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" {...props}>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-4-4h8v-2H8v2zm0-4h8v-2H8v2zm0-4h8V8H8v2z" />
+    </svg>
+);
+
+export const PerplexityIcon = (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" {...props}>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2V7zm0 8h2v2h-2v-2z" />
     </svg>
 );
