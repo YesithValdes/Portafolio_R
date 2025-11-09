@@ -31,7 +31,7 @@ const skills = [
   { name: 'GitHub', icon: <GithubIcon className="h-10 w-10" /> },
 ];
 
-const duplicatedSkills = [...skills, ...skills, ...skills];
+const duplicatedSkills = [...skills, ...skills, ...skills, ...skills];
 
 export default function Skills() {
     const plugin = useRef(
