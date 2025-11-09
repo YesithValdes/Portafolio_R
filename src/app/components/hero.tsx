@@ -2,7 +2,7 @@ import { Button } from '@/components/ui/button';
 
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center">
+    <section className="min-h-screen flex items-center">
       <div className="container mx-auto px-4 md:px-8 text-left max-w-4xl">
         <p className="font-mono text-primary mb-4 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
           Hi, my name is
