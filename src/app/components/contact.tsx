@@ -5,7 +5,7 @@ export default function Contact() {
     <section id="contact" className="py-32 text-center">
       <div className="max-w-xl mx-auto">
         <h2 className="font-mono text-primary mb-4">
-          04. What&apos;s Next?
+          What&apos;s Next?
         </h2>
         <h3 className="font-headline text-4xl md:text-5xl font-bold text-white mb-4">
           Get In Touch
