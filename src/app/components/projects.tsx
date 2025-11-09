@@ -30,16 +30,10 @@ export default function Projects() {
         {projects.map((project, index) => (
           <Card key={project.id} className="bg-card/80 border-border/20 hover:border-primary/50 transition-all duration-300 group flex flex-col">
             <CardHeader className="p-0">
-              <div className="relative aspect-video overflow-hidden rounded-t-lg">
-                <Image
-                  src={project.imageUrl}
-                  alt={project.description}
-                  data-ai-hint={project.imageHint}
-                  width={600}
-                  height={400}
-                  className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300"
-                />
-                 <div className="absolute inset-0 bg-background/50"></div>
+              <div className="relative aspect-video overflow-hidden rounded-t-lg flex items-center justify-center bg-background/50">
+                <div className="number-animation text-9xl font-bold text-primary" style={{ animationDelay: `${index * 0.2}s` }}>
+                  {index + 1}
+                </div>
               </div>
             </CardHeader>
           </Card>
