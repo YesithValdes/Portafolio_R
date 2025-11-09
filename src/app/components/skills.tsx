@@ -31,9 +31,11 @@ const skills = [
   { name: 'GitHub', icon: <GithubIcon className="h-10 w-10" /> },
 ];
 
+const duplicatedSkills = [...skills, ...skills];
+
 export default function Skills() {
     const plugin = useRef(
-        Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false })
+        Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: false, stopOnFocusIn: false })
     )
   return (
     <section id="skills" className="py-32">
@@ -51,7 +53,7 @@ export default function Skills() {
         className="w-full max-w-4xl mx-auto"
       >
         <CarouselContent className="[mask-image:linear-gradient(to_right,rgba(0,0,0,0)_0%,rgb(0,0,0)_10%,rgb(0,0,0)_90%,rgba(0,0,0,0)_100%)]">
-          {skills.map((skill, index) => (
+          {duplicatedSkills.map((skill, index) => (
             <CarouselItem key={index} className="basis-1/2 md:basis-1/3 lg:basis-1/5">
                 <div className="flex flex-col items-center gap-4 text-center">
                     <div className="p-4 rounded-full bg-card/80 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
