@@ -13,25 +13,25 @@ export default function Home() {
       <Header />
       <main>
         <div className="relative">
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
             <Hero />
           </div>
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
             <div className="container mx-auto px-4 md:px-8">
                 <About />
             </div>
           </div>
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
              <div className="container mx-auto px-4 md:px-8">
                 <Skills />
             </div>
           </div>
-          <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+          <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
              <div className="container mx-auto px-4 md:px-8">
                 <Projects />
             </div>
           </div>
-           <div className="sticky top-0 h-screen flex flex-col items-center justify-center">
+           <div className="sticky top-0 h-screen flex flex-col items-center justify-center bg-background">
              <div className="container mx-auto px-4 md:px-8">
                 <Contact />
             </div>
