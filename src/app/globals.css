@@ -209,10 +209,9 @@
   }
 
   @keyframes colorChange {
-    0% { color: hsl(var(--primary)); }
-    33% { color: hsl(var(--chart-4)); }
-    66% { color: hsl(var(--accent)); }
-    100% { color: hsl(var(--primary)); }
+    0%, 100% { color: #FF4500; } /* red-orange */
+    33% { color: #008080; } /* green-blue */
+    66% { color: #FFFFFF; } /* white */
   }
 
   .animate-color-change {
