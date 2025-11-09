@@ -1,3 +1,12 @@
+
+'use client';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel"
 import {
   N8nIcon,
   PromptingIcon,
@@ -30,16 +39,28 @@ export default function Skills() {
           Skills
         </h2>
       </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
-        {skills.map((skill) => (
-          <div key={skill.name} className="flex flex-col items-center gap-4 text-center">
-            <div className="p-4 rounded-full bg-card/80 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
-              {skill.icon}
-            </div>
-            <p className="font-mono text-sm text-gray-300">{skill.name}</p>
-          </div>
-        ))}
-      </div>
+      <Carousel
+        opts={{
+          align: "start",
+          loop: true,
+        }}
+        className="w-full max-w-4xl mx-auto"
+      >
+        <CarouselContent>
+          {skills.map((skill, index) => (
+            <CarouselItem key={index} className="basis-1/2 md:basis-1/3 lg:basis-1/5">
+                <div className="flex flex-col items-center gap-4 text-center">
+                    <div className="p-4 rounded-full bg-card/80 transition-all duration-300 ease-in-out hover:bg-primary/10 hover:drop-shadow-glow">
+                    {skill.icon}
+                    </div>
+                    <p className="font-mono text-sm text-gray-300">{skill.name}</p>
+                </div>
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+        <CarouselPrevious />
+        <CarouselNext />
+      </Carousel>
     </section>
   );
 }
