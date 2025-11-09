@@ -22,7 +22,7 @@ export default function About() {
         </>
       )}
       <div className='relative'>
-        <div className="text-center mb-12">
+        <div className="mb-12">
           <h2 className="font-headline text-3xl font-bold text-primary">
             About Me
           </h2>
