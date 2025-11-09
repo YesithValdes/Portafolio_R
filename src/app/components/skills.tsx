@@ -17,6 +17,7 @@ import {
   PerplexityIcon,
   GithubIcon,
 } from './tech-icons';
+import { cn } from '@/lib/utils';
 
 const skills = [
   { name: 'n8n', icon: <N8nIcon className="h-10 w-10" /> },
@@ -49,7 +50,7 @@ export default function Skills() {
         }}
         className="w-full max-w-4xl mx-auto"
       >
-        <CarouselContent>
+        <CarouselContent className="[mask-image:linear-gradient(to_right,rgba(0,0,0,0)_0%,rgb(0,0,0)_10%,rgb(0,0,0)_90%,rgba(0,0,0,0)_100%)]">
           {skills.map((skill, index) => (
             <CarouselItem key={index} className="basis-1/2 md:basis-1/3 lg:basis-1/5">
                 <div className="flex flex-col items-center gap-4 text-center">
