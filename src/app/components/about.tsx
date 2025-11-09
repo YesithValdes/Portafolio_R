@@ -41,20 +41,21 @@ export default function About() {
             </p>
             </div>
 
-            <div className="md:col-span-2 relative group w-full max-w-sm mx-auto">
+            <div className="md:col-span-2 relative group w-full max-w-sm mx-auto flex items-center justify-center">
             {profileImage && (
-                <div className="relative w-full aspect-square rounded-lg overflow-hidden">
-                    <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
-                    <div className="absolute top-4 left-4 w-full h-full border-2 border-primary rounded-lg group-hover:top-3 group-hover:left-3 transition-all duration-300"></div>
-                    <Image
-                    src={profileImage.imageUrl}
-                    alt={profileImage.description}
-                    data-ai-hint={profileImage.imageHint}
-                    width={400}
-                    height={400}
-                    className="object-cover w-full h-full rounded-lg filter grayscale group-hover:grayscale-0 transition-all duration-300"
-                    />
-                </div>
+              <div className="relative w-64 h-64 md:w-72 md:h-72">
+                <div className="absolute inset-0 rounded-full bg-primary/10 animate-pulse"></div>
+                <div className="absolute inset-2 rounded-full bg-card/80 shadow-inner"></div>
+                <Image
+                  src={profileImage.imageUrl}
+                  alt={profileImage.description}
+                  data-ai-hint={profileImage.imageHint}
+                  width={400}
+                  height={400}
+                  className="relative object-cover w-full h-full rounded-full p-2 filter grayscale group-hover:grayscale-0 transition-all duration-300 transform group-hover:scale-105"
+                />
+                 <div className="absolute inset-0 rounded-full border-2 border-primary/50 group-hover:border-primary transition-colors duration-300"></div>
+              </div>
             )}
             </div>
         </div>
